@@ -65,7 +65,7 @@ public class CalculatorServiceTest {
     }
 
     @Test
-    void extraTest() {
+    void dummyTest() {
         double result =calculatorService.add(5, 3);
         assertEquals(8.0, result, 0.01);
     }
