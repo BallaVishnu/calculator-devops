@@ -63,4 +63,10 @@ public class CalculatorServiceTest {
             () -> calculatorService.divide(10.0, 0.0)
         );
     }
+
+    @Test
+    void extraTest() {
+        double result =calculatorService.add(5, 3);
+        assertEquals(8.0, result, 0.01);
+    }
 }
